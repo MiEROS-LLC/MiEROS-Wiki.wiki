@@ -9,6 +9,7 @@ Welcome to the MiEROS-Wiki wiki!
     <a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/MiEROS">MiEROS</a>
     <ul>
       <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/MiEROS-Overview">Overview</a></li>
+  <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/Logging-In">Logging In!</a></li>
       <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/MiEROS-Marketplace">Marketplace</a></li>
       <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/My-MiEROS-Stuff">My MiEROS Stuff</a></li>
       <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/Become-a-Verified-Creator">Become a Verified Creator</a></li>
@@ -31,6 +32,5 @@ Welcome to the MiEROS-Wiki wiki!
   <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/Socials">Socials</a></li>
   <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/Expenses">Expenses</a></li>
   <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/Metaverse">Metaverse</a></li>
-  <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/Logging-In">Logging In!</a></li>
   <li><a href="https://github.com/MiEROS-LLC/MiEROS-Wiki/wiki/Cart">Cart</a></li>
 </ul>
