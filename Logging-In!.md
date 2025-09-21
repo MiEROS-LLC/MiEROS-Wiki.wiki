@@ -15,6 +15,14 @@ MiEROS provides a comprehensive authentication system powered by **Google Fireba
 - **Facebook** - Facebook OAuth integration (coming soon)
 - **X (Twitter)** - Twitter OAuth integration (coming soon)
 
+## 🎥 Platform Overview Video
+
+Watch our comprehensive platform overview to understand MiEROS before getting started:
+
+**[📺 Watch MiEROS Platform Video](https://mieros.org/video/MieROS_G.mp4)**
+
+This video provides an in-depth look at the MiEROS platform, its features, and how to get the most out of your health and wellness journey.
+
 ## 🚀 Getting Started
 
 ### Step 1: Choose Your Login Method
