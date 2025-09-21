@@ -19,7 +19,10 @@ MiEROS provides a comprehensive authentication system powered by **Google Fireba
 
 Watch our comprehensive platform overview to understand MiEROS before getting started:
 
-**[📺 Watch MiEROS Platform Video](https://mieros.org/video/MieROS_G.mp4)**
+<video width="100%" controls autoplay muted>
+  <source src="https://mieros.org/video/MieROS_G.mp4" type="video/mp4">
+  Your browser does not support the video tag. <a href="https://mieros.org/video/MieROS_G.mp4">Click here to watch the video</a>
+</video>
 
 This video provides an in-depth look at the MiEROS platform, its features, and how to get the most out of your health and wellness journey.
 
