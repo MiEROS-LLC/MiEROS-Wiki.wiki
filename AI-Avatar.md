@@ -14,6 +14,9 @@ The AI Avatar system creates lifelike digital personas that can communicate thro
 - **Health Coaching** - Specialized health and wellness guidance
 - **Personalized Responses** - Tailored interactions based on user data
 
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/e365af0a-cdfb-49b3-af07-68082779a50c" />
+
+
 ## 🎥 Video Interface
 
 ### Avatar Display
